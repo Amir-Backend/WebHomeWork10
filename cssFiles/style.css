@@ -1,0 +1,126 @@
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+@import url('https://cdn.jsdelivr.net/gh/font-store/iransansx/css/iransansx.css');
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body{
+     font-family: "IRANSansX", "Vazirmatn", sans-serif;
+     direction: rtl;
+     line-height: 1.8;
+     color: #212529;
+     background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Vazirmatn", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+
+p, span, li, a, button, input {
+  font-family: "IRANSansX", sans-serif;
+  font-weight: 400;
+}
+
+h1 { font-weight: 800; }
+h2 { font-weight: 700; }
+h3 { font-weight: 600; }
+
+p  { font-weight: 400; }
+small { font-weight: 300; }
+
+
+header{
+    background-color: blue;
+    height: 100px;
+    margin: 10px;
+    border: 1px solid blue;
+    border-radius: 16px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+.page-titler{
+    font-weight: bolder;
+    text-align: center;
+}
+
+.badge{
+    border: 1px solid darkblue ;
+    border-radius: 16px;
+    margin: 2px;
+    height: 25px;
+    color: aliceblue;
+    background-color: darkblue;
+    position: relative;
+    left: -1px;
+    top: 0px;
+}
+
+.cols-wrapper {
+  display: flex;
+  gap: 30px;    
+  justify-content: center;
+  flex-wrap: wrap;       
+}
+
+.col-1{
+    border: 1px solid blue;
+    border-radius: 16px;
+    width: 350px;
+    height: 350px;
+    text-align: center;
+}
+
+button.add{
+    background-color: cornflowerblue;
+    border : 1px solid blue;
+    border-radius: 16px;
+    width: 75px;
+    height: 35px;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+button.fav{
+    background-color:rgb(218, 105, 127);
+    border : 1px solid crimson;
+    border-radius: 16px;
+    width: 75px;
+    height: 35px;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+button.top{
+    background-color: cornflowerblue;
+    border : 1px solid blue;
+    border-radius: 16px;
+    width: 75px;
+    height: 35px;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+.fav {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.heart {
+  color: #999;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.heart.liked {
+  color: crimson;
+  transform: scale(1.2);
+}
